@@ -1,0 +1,40 @@
+{
+	"name": "raygt",
+	"version": "1.0.0",
+	"description": "JavaScript implementation of Ray Geometry Topology (RayGT)",
+	"keywords": [
+		"raygt",
+		"geometry",
+		"topology",
+		"geojson",
+		"gis"
+	],
+	"main": "./src/index.js",
+	"types": "./src/index.d.ts",
+	"exports": {
+		".": {
+			"require": "./src/index.js",
+			"import": "./src/index.mjs",
+			"types": "./src/index.d.ts"
+		}
+	},
+	"files": [
+		"src",
+		"spec.md",
+		"README.md",
+		"LICENSE"
+	],
+	"sideEffects": false,
+	"license": "MIT",
+	"repository": {
+		"type": "git",
+		"url": "https://github.com/najimovs/raygt.git"
+	},
+	"homepage": "https://github.com/najimovs/raygt#readme",
+	"bugs": {
+		"url": "https://github.com/najimovs/raygt/issues"
+	},
+	"engines": {
+		"node": ">=14"
+	}
+}
